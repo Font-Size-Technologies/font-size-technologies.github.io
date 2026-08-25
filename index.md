@@ -15,9 +15,7 @@ title: Home
       </p>
 
   </div>
-</section>
 
-<section class="hero">
   <div class="container">
     <div class="hero-content">
       <!-- <p class="eyebrow">Your Company</p> -->
