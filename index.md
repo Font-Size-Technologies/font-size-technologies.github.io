@@ -14,22 +14,19 @@ title: Home
          Human-centered design guides how we develop software applications.
       </p>
 
-      <!-- <a class="button" href="#about">Learn more</a> -->
-    </div>
-
-    <!-- <img src="/images/hero.jpg" alt="Description of your image"> -->
   </div>
 </section>
 
-<!--
-<section id="about" class="section">
+<section class="hero">
   <div class="container">
-    <h2>What we do</h2>
+    <div class="hero-content">
+      <!-- <p class="eyebrow">Your Company</p> -->
 
-    <p>
-      A little more information about your company,
-      product, or mission.
-    </p>
+      <h1>More to come.</h1>
+
+      <p class="hero-text">
+         We will soon release our first application, so check back in again to follow our journey.
+      </p>
+
   </div>
 </section>
--->
