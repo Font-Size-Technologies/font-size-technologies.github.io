@@ -21,7 +21,7 @@ We do not sell personal information. We may share information with service provi
 
 We retain information only for as long as reasonably necessary for the purposes described in this policy. You may contact us to request deletion of personal information.
 
-## Contact
+## Contact Us
 
 contact@fontsizetech.com
 
